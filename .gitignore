@@ -1,0 +1,12 @@
+dataset/
+outputs/preprocessed_data.npz
+outputs/**/last.pt
+outputs/**/*.log
+*.log
+*.cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+.env
